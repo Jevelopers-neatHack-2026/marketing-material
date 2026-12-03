@@ -6748,7 +6748,7 @@
       "source": {
         "repo": "Jevelopers-neatHack-2026/marketing-material",
         "path": "docs/collateral-inventory.json",
-        "revision": "sha256:aea403c5477561c8335d1a7dccbf89d17f467726eb7512f38bb5ab406b95d9cd",
+        "revision": "sha256:7bdb87b816f455387d2f8a161e97e4277f94b8b2f70d2769c3d1fcbacb09b0b0",
         "revisionKind": "sha256_content_digest",
         "url": null,
         "restrictedOriginalReference": null
@@ -6807,7 +6807,7 @@
       "compositionDependencies": [],
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "aea403c5477561c8335d1a7dccbf89d17f467726eb7512f38bb5ab406b95d9cd",
+        "value": "7bdb87b816f455387d2f8a161e97e4277f94b8b2f70d2769c3d1fcbacb09b0b0",
         "status": "Exact SHA-256 content digest of current inventory bytes; the register is external to this source file."
       },
       "reviewer": "User-assigned marketing-material supervisor for marketing wording; independent and producer/source-owner review pending.",
@@ -8867,7 +8867,7 @@
       "source": {
         "repo": "Jevelopers-neatHack-2026/marketing-material",
         "path": "release/v0.1.0-rehearsal/manifest.json",
-        "revision": "sha256:51fd4ebd501012ce4d6ab4d8bf8f64ce469a8a304bdf95bbc6beb74d8ba5a885",
+        "revision": "sha256:08c15e221fb8c20167314c22ba76651fb6cfa3964957a98c8d0e057e95c9b2bb",
         "revisionKind": "git_commit",
         "url": null,
         "restrictedOriginalReference": null
@@ -8925,7 +8925,7 @@
       "compositionDependencies": [],
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "51fd4ebd501012ce4d6ab4d8bf8f64ce469a8a304bdf95bbc6beb74d8ba5a885",
+        "value": "08c15e221fb8c20167314c22ba76651fb6cfa3964957a98c8d0e057e95c9b2bb",
         "status": "Computed from exact current bytes; source pin is the immutable commit containing these exact bytes."
       },
       "reviewer": "User-assigned marketing-material supervisor for marketing wording; independent and producer/source-owner review pending.",
