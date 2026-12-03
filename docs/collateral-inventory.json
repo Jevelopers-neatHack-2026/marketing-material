@@ -7992,6 +7992,18 @@
       "trackedAtRevision": "sha256:0cdf5b5fd935f0986c8c1b61306e8294bfe9b710ca856428cfb45296ab181aec",
       "sha256": "0cdf5b5fd935f0986c8c1b61306e8294bfe9b710ca856428cfb45296ab181aec",
       "provenanceRecordId": "PROV-FILE-7B2CDBFF3B53"
+    },
+    {
+      "fileId": "FILE-6E88A79E79B0",
+      "path": "release/v0.1.0-rehearsal/history/manifest-51fd4ebd501012ce.json",
+      "classification": "internal_package_control",
+      "pathAvailability": "created_in_candidate",
+      "lifecycleState": "not_applicable",
+      "exists": true,
+      "releaseEligible": false,
+      "trackedAtRevision": "sha256:51fd4ebd501012ce4d6ab4d8bf8f64ce469a8a304bdf95bbc6beb74d8ba5a885",
+      "sha256": "51fd4ebd501012ce4d6ab4d8bf8f64ce469a8a304bdf95bbc6beb74d8ba5a885",
+      "provenanceRecordId": "PROV-FILE-6E88A79E79B0"
     }
   ],
   "submissionScope": {
