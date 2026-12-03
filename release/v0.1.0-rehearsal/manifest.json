@@ -3,7 +3,7 @@
   "packageVersion": "v0.1.0-rehearsal",
   "releaseClass": "draft_rehearsal_only",
   "lifecycleState": "draft_rehearsal_only",
-  "candidateSourceCommitAtGeneration": "58a7374a32d4aef43982f43a57f9edbdce36d114",
+  "candidateSourceCommitAtGeneration": "9723bd855c8904ac9329759f905dd5bf38f67fba",
   "manifestGenerationTime": "Not self-certified; if needed, record the execution time in the separate release review record after this manifest is committed.",
   "contentAddresses": {
     "algorithm": "SHA-256",
@@ -1083,7 +1083,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -1344,7 +1344,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -1496,7 +1496,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -1648,7 +1648,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -1800,7 +1800,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -2016,7 +2016,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -2473,7 +2473,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -2702,7 +2702,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         }
       },
       "sceneIds": [
@@ -2984,7 +2984,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         }
       },
       "sceneIds": [
@@ -3189,7 +3189,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -3539,7 +3539,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         }
       },
       "sceneIds": [
@@ -3794,7 +3794,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         }
       },
       "sceneIds": [
@@ -3972,7 +3972,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -4403,7 +4403,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         }
       },
       "sceneIds": [],
@@ -4530,7 +4530,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -4883,7 +4883,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         }
       },
       "sceneIds": [
@@ -5123,7 +5123,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         }
       },
       "sceneIds": [
@@ -5286,7 +5286,7 @@
         "format": {
           "extension": "md",
           "name": "Markdown",
-          "mediaType": "application/octet-stream"
+          "mediaType": "text/markdown"
         },
         "dimensions": {
           "width": null,
@@ -6494,7 +6494,7 @@
       "format": {
         "extension": "srt",
         "name": "SubRip SRT",
-        "mediaType": "application/x-subrip"
+        "mediaType": "text/plain"
       },
       "packageCopy": {
         "path": "release/v0.1.0-rehearsal/assets/demo-001-demo-rehearsal-captions-001-r11-repository-internal-review-text-en-us-silent-rehearsal-captions.srt",
@@ -6568,7 +6568,7 @@
       "format": {
         "extension": "vtt",
         "name": "WebVTT",
-        "mediaType": "application/octet-stream"
+        "mediaType": "text/vtt"
       },
       "packageCopy": {
         "path": "release/v0.1.0-rehearsal/assets/demo-001-demo-rehearsal-captions-001-r11-repository-internal-review-text-en-us-silent-rehearsal-captions.vtt",
@@ -7712,7 +7712,7 @@
       "format": {
         "extension": "md",
         "name": "Markdown",
-        "mediaType": "application/octet-stream"
+        "mediaType": "text/markdown"
       },
       "dimensions": {
         "width": null,
@@ -7906,7 +7906,7 @@
     {
       "path": "docs/collateral-inventory.json",
       "exists": true,
-      "sha256": "e5c030000f603f809cd48f360188d39ef67947c6d14b774762625ccb079ab0f0",
+      "sha256": "b995b9f999493e35e7e02d740baca1752e82b8a6594f5302d4149a49fa22f3ae",
       "sourceCommitId": null,
       "sourcePinStatus": "self_reference_projection",
       "format": {
@@ -7940,7 +7940,7 @@
     {
       "path": "review/provenance.json",
       "exists": true,
-      "sha256": "de75aee4464597156575fa2e57c391a0466b9c08c6de136ea9ca80e62b841f0e",
+      "sha256": "03b179421e45b1ffcfbc411401fc51ed88e4485063ad9afb95ffae3b57877be3",
       "sourceCommitId": null,
       "sourcePinStatus": "self_reference_projection",
       "format": {
@@ -7983,7 +7983,7 @@
       "format": {
         "extension": "md",
         "name": "Markdown",
-        "mediaType": "application/octet-stream"
+        "mediaType": "text/markdown"
       },
       "purpose": "manifest validation or source/review evidence; not a reusable campaign asset by itself"
     },
@@ -8009,7 +8009,7 @@
       "format": {
         "extension": "md",
         "name": "Markdown",
-        "mediaType": "application/octet-stream"
+        "mediaType": "text/markdown"
       },
       "purpose": "manifest validation or source/review evidence; not a reusable campaign asset by itself"
     },
@@ -8022,7 +8022,7 @@
       "format": {
         "extension": "md",
         "name": "Markdown",
-        "mediaType": "application/octet-stream"
+        "mediaType": "text/markdown"
       },
       "purpose": "manifest validation or source/review evidence; not a reusable campaign asset by itself"
     },
@@ -8122,7 +8122,7 @@
     "docs/collateral-inventory.json": {
       "path": "docs/collateral-inventory.json",
       "exists": true,
-      "sha256": "e5c030000f603f809cd48f360188d39ef67947c6d14b774762625ccb079ab0f0",
+      "sha256": "b995b9f999493e35e7e02d740baca1752e82b8a6594f5302d4149a49fa22f3ae",
       "sourceCommitId": null,
       "sourcePinStatus": "self_reference_projection",
       "format": {
@@ -8156,7 +8156,7 @@
     "review/provenance.json": {
       "path": "review/provenance.json",
       "exists": true,
-      "sha256": "de75aee4464597156575fa2e57c391a0466b9c08c6de136ea9ca80e62b841f0e",
+      "sha256": "03b179421e45b1ffcfbc411401fc51ed88e4485063ad9afb95ffae3b57877be3",
       "sourceCommitId": null,
       "sourcePinStatus": "self_reference_projection",
       "format": {
@@ -8225,7 +8225,7 @@
       "format": {
         "extension": "md",
         "name": "Markdown",
-        "mediaType": "application/octet-stream"
+        "mediaType": "text/markdown"
       },
       "purpose": "manifest validation or source/review evidence; not a reusable campaign asset by itself"
     },
@@ -8272,7 +8272,7 @@
   "toolchain": {
     "packageBuilder": "python3 tools/package_collateral.py",
     "packageBuilderPython": "3.9.6",
-    "packageBuilderPlatform": "macOS-27.0.1-arm64-arm-64bit",
+    "packageBuilderPlatform": "Linux-6.12.117+deb12-amd64-x86_64-with-glibc2.36",
     "assetRenderRecipe": "node tools/render_collateral.mjs",
     "assetRenderEvidence": {
       "command": "node tools/render_collateral.mjs",
@@ -8282,7 +8282,7 @@
       "pillow": "11.3.0",
       "evidenceType": "Executed local browser render; author verification, not independent approval"
     },
-    "videoProbe": "ffprobe version 8.1 Copyright (c) 2007-2026 the FFmpeg developers",
+    "videoProbe": "ffprobe version N-129461-ga2c031c450-20261202 Copyright (c) 2007-2026 the FFmpeg developers",
     "providerMode": "none",
     "networkAccess": "not used by package builder or validator",
     "paidServiceCalls": 0,

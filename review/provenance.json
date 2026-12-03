@@ -6748,7 +6748,7 @@
       "source": {
         "repo": "Jevelopers-neatHack-2026/marketing-material",
         "path": "docs/collateral-inventory.json",
-        "revision": "sha256:7f45288cdc8291c1f72c5ca1e99b6d3e592ad6990898ed7fd780ce94318ca382",
+        "revision": "sha256:7bdb87b816f455387d2f8a161e97e4277f94b8b2f70d2769c3d1fcbacb09b0b0",
         "revisionKind": "sha256_content_digest",
         "url": null,
         "restrictedOriginalReference": null
@@ -6807,7 +6807,7 @@
       "compositionDependencies": [],
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "7f45288cdc8291c1f72c5ca1e99b6d3e592ad6990898ed7fd780ce94318ca382",
+        "value": "7bdb87b816f455387d2f8a161e97e4277f94b8b2f70d2769c3d1fcbacb09b0b0",
         "status": "Exact SHA-256 content digest of current inventory bytes; the register is external to this source file."
       },
       "reviewer": "User-assigned marketing-material supervisor for marketing wording; independent and producer/source-owner review pending.",
@@ -8867,7 +8867,7 @@
       "source": {
         "repo": "Jevelopers-neatHack-2026/marketing-material",
         "path": "release/v0.1.0-rehearsal/manifest.json",
-        "revision": "88ef96d36153557298f1eb856eea8a80ee5ae5c5",
+        "revision": "sha256:08c15e221fb8c20167314c22ba76651fb6cfa3964957a98c8d0e057e95c9b2bb",
         "revisionKind": "git_commit",
         "url": null,
         "restrictedOriginalReference": null
@@ -8925,7 +8925,7 @@
       "compositionDependencies": [],
       "checksum": {
         "algorithm": "SHA-256",
-        "value": "51fd4ebd501012ce4d6ab4d8bf8f64ce469a8a304bdf95bbc6beb74d8ba5a885",
+        "value": "08c15e221fb8c20167314c22ba76651fb6cfa3964957a98c8d0e057e95c9b2bb",
         "status": "Computed from exact current bytes; source pin is the immutable commit containing these exact bytes."
       },
       "reviewer": "User-assigned marketing-material supervisor for marketing wording; independent and producer/source-owner review pending.",
@@ -35695,6 +35695,1710 @@
         "status": "Exact current bytes for internal candidate review; no approval granted."
       },
       "reviewer": "User-assigned marketing-material supervisor for marketing wording; independent and producer/source-owner review pending.",
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "This record grants no external destination permission.",
+        "Independent exact-revision and applicable source-owner review remain pending."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-F813DF382225",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/LICENSE",
+        "revision": "sha256:58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/LICENSE",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/LICENSE"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-B966157AE025",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/SKILL.md",
+        "revision": "sha256:9bda4bd3adc5ab09e30c19ea6b9a0bf673f0a4b190bf7624fc1b0dc5f1fcf9c1",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/SKILL.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/SKILL.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "9bda4bd3adc5ab09e30c19ea6b9a0bf673f0a4b190bf7624fc1b0dc5f1fcf9c1",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-44F76B872B34",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/browse-the-web.md",
+        "revision": "sha256:c78beb4ce000b40284f7fc90988471d06ac4db3c553878f29cc3276bbbfecfeb",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/browse-the-web.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/browse-the-web.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "c78beb4ce000b40284f7fc90988471d06ac4db3c553878f29cc3276bbbfecfeb",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-B1A0CE26C5C0",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/callable.md",
+        "revision": "sha256:42e1c0496022b0cacd3647510d2ca3afc87159d825f7072089ccbaf2307c641a",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/callable.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/callable.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "42e1c0496022b0cacd3647510d2ca3afc87159d825f7072089ccbaf2307c641a",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-F5B58F7A4E2D",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/client-sdk.md",
+        "revision": "sha256:efda15f0562b05832cc7017da1d3398764c1d4f125ea03f68df149e074c107e6",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/client-sdk.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/client-sdk.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "efda15f0562b05832cc7017da1d3398764c1d4f125ea03f68df149e074c107e6",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-7AE519077D15",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/codemode.md",
+        "revision": "sha256:bcc04b7787a7dc3ac6d2f35eb2889ac5ef88e7bece273a575e0cfe027b443f48",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/codemode.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/codemode.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "bcc04b7787a7dc3ac6d2f35eb2889ac5ef88e7bece273a575e0cfe027b443f48",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-A4FE25E3D49C",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/configuration.md",
+        "revision": "sha256:4da1deb6c0f6e143b9bea5e048fa5de3b418f6b723912ad5c2b3434195f9991c",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/configuration.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/configuration.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "4da1deb6c0f6e143b9bea5e048fa5de3b418f6b723912ad5c2b3434195f9991c",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-FAF20C7C0B61",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/durable-execution.md",
+        "revision": "sha256:782a3e886707b363e53bf9e93b2c62b24d95500aade0fd65f13029bd46dee604",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/durable-execution.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/durable-execution.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "782a3e886707b363e53bf9e93b2c62b24d95500aade0fd65f13029bd46dee604",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-0140A995A7A4",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/email.md",
+        "revision": "sha256:71eadd3631a7763dec0ce0b3d06316d1a70663e4cd1e16f8f8f5527d785d149d",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/email.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/email.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "71eadd3631a7763dec0ce0b3d06316d1a70663e4cd1e16f8f8f5527d785d149d",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-BCEC88889D1C",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/human-in-the-loop.md",
+        "revision": "sha256:275aec5f411c94134c7841bb9f31f1c5a07a759ec9dda14df8d3ed4b96acee1a",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/human-in-the-loop.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/human-in-the-loop.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "275aec5f411c94134c7841bb9f31f1c5a07a759ec9dda14df8d3ed4b96acee1a",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-3873C71D3931",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/mcp.md",
+        "revision": "sha256:fdc0cb2e434da4750e892bfee9fd325a25d6bf113578892b0b4a3eaa4aded394",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/mcp.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/mcp.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "fdc0cb2e434da4750e892bfee9fd325a25d6bf113578892b0b4a3eaa4aded394",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-C7AB0CDDF785",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/observability.md",
+        "revision": "sha256:34e33ba3343320254b80c729e3c87f9eb3efa0be554875b18571cbb7d3530695",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/observability.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/observability.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "34e33ba3343320254b80c729e3c87f9eb3efa0be554875b18571cbb7d3530695",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-6BD2851D14CB",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/queue-retries.md",
+        "revision": "sha256:966e7cbe309f46c7ed39f8a6e8fcd9beea0eeedc248a9005073a1266c188cf4d",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/queue-retries.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/queue-retries.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "966e7cbe309f46c7ed39f8a6e8fcd9beea0eeedc248a9005073a1266c188cf4d",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-E7FB19D72AE9",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/routing.md",
+        "revision": "sha256:a6d82c736eac8815c87b1d2203eec23e2d252f3de10d5c574c9d6e2a69c729d3",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/routing.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/routing.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "a6d82c736eac8815c87b1d2203eec23e2d252f3de10d5c574c9d6e2a69c729d3",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-629DE0275F4C",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/server-driven-messages.md",
+        "revision": "sha256:fb12b6e818ee46a9a9ef8a78492d5d01d93ac6da01fa1da5e551bd44d91ce671",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/server-driven-messages.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/server-driven-messages.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "fb12b6e818ee46a9a9ef8a78492d5d01d93ac6da01fa1da5e551bd44d91ce671",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-B9A15D36A923",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/skill-feedback.md",
+        "revision": "sha256:4398b5597999dba7d0887bb62c30b8f917e78ab11600e2c8038dfe7a4d617392",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/skill-feedback.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/skill-feedback.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "4398b5597999dba7d0887bb62c30b8f917e78ab11600e2c8038dfe7a4d617392",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-43586D0CD787",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/state-scheduling.md",
+        "revision": "sha256:76fca096c36f01b8c5420391de71bd22838bf0914adda303d384fecb99c79684",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/state-scheduling.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/state-scheduling.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "76fca096c36f01b8c5420391de71bd22838bf0914adda303d384fecb99c79684",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-C90F9A231C2A",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/streaming-chat.md",
+        "revision": "sha256:210ae4fafe0b4b553b98717c0df020a35d1ad2b9742e2083e406564200902174",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/streaming-chat.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/streaming-chat.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "210ae4fafe0b4b553b98717c0df020a35d1ad2b9742e2083e406564200902174",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-99918ED6F9DB",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/think.md",
+        "revision": "sha256:9ad3c294f7feef292cdbe6ece0ac916054e4604af00e91fd02a4216fc4ad9df5",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/think.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/think.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "9ad3c294f7feef292cdbe6ece0ac916054e4604af00e91fd02a4216fc4ad9df5",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-B8BEEC480D5E",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/voice.md",
+        "revision": "sha256:ef23a2e20cdce96f606008f29d2d77145e04b0c73491505e5d971ec130bbe05f",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/voice.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/voice.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "ef23a2e20cdce96f606008f29d2d77145e04b0c73491505e5d971ec130bbe05f",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-FAB9D2B3ECC3",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/webhooks-push.md",
+        "revision": "sha256:0ec967c03a5701d04505b1d1e47d056dcaf30c8326299a014b3e3e84ed4ed22f",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/webhooks-push.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/webhooks-push.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "0ec967c03a5701d04505b1d1e47d056dcaf30c8326299a014b3e3e84ed4ed22f",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-7B2CDBFF3B53",
+      "kind": "repository_navigation",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": ".agents/skills/agents-sdk/references/workflows.md",
+        "revision": "sha256:0cdf5b5fd935f0986c8c1b61306e8294bfe9b710ca856428cfb45296ab181aec",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-02",
+      "creator": "Cloudflare skill contributors",
+      "toolModel": "OpenAI Codex recorded the imported file's provenance.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "Public developer documentation with no personal subjects."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Cloudflare publishes this source under Apache 2.0.",
+        "owner": "Cloudflare and upstream contributors",
+        "approvedDestinations": [
+          "Internal candidate review"
+        ],
+        "externalPublication": false
+      },
+      "attribution": {
+        "required": true,
+        "reference": "https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/workflows.md",
+        "reason": "Retain the Apache 2.0 source attribution and license."
+      },
+      "allowedDestinations": [
+        "Internal candidate review"
+      ],
+      "allowedModifications": [
+        "Verbatim vendoring for project agent tooling"
+      ],
+      "expiry": "On change of the pinned source or destination",
+      "reviewTrigger": [
+        "Pinned source change",
+        "Proposed use in collateral"
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Repository documentation",
+        "visualPixelReview": "Not applicable to vendor documentation.",
+        "renderedMetadataAndNotesReview": "Not applicable to vendor documentation.",
+        "releaseExportExists": false,
+        "scope": "Repository support file"
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Copied verbatim from https://github.com/cloudflare/skills/blob/47dfc2ce969bf62acf8bc231198ade4bb02712e0/skills/agents-sdk/references/workflows.md"
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "0cdf5b5fd935f0986c8c1b61306e8294bfe9b710ca856428cfb45296ab181aec",
+        "status": "Exact vendored bytes"
+      },
+      "reviewer": null,
+      "reviewDate": null,
+      "reviewStatus": "pending",
+      "publishability": "blocked",
+      "blockers": [
+        "Registered as a repository support file with release eligibility disabled."
+      ]
+    },
+    {
+      "assetId": "PROV-FILE-6E88A79E79B0",
+      "kind": "internal_package_control",
+      "source": {
+        "repo": "Jevelopers-neatHack-2026/marketing-material",
+        "path": "release/v0.1.0-rehearsal/history/manifest-51fd4ebd501012ce.json",
+        "revision": "sha256:51fd4ebd501012ce4d6ab4d8bf8f64ce469a8a304bdf95bbc6beb74d8ba5a885",
+        "revisionKind": "sha256_content_digest",
+        "url": null,
+        "restrictedOriginalReference": null
+      },
+      "createdAt": "2026-12-03",
+      "creator": "Repository package builder retaining the exact prior internal draft during the Cloudflare Agents SDK rollout.",
+      "toolModel": "Codex with the repository package builder under Python 3.9.6 and Pillow 11.3.0. No external product or provider calls.",
+      "evidenceClassification": "internal_candidate_evidence",
+      "consent": {
+        "status": "not_applicable_synthetic_or_first_party_candidate",
+        "subjects": [],
+        "details": "No external subject or private customer material is asserted in this file; this classification does not establish source-owner or brand rights."
+      },
+      "permission": {
+        "status": "authorized_internal_candidate_review_only",
+        "reference": "Internal candidate-review permission only under the assigned repository task; source-owner, brand and destination rights are not granted.",
+        "owner": "User-assigned marketing-material supervisor; relevant upstream source owners retain external rights authority.",
+        "approvedDestinations": [
+          "Internal repository candidate review"
+        ],
+        "externalPublication": "not granted"
+      },
+      "attribution": {
+        "required": false,
+        "reference": null,
+        "reason": "First-party draft text, local tooling, or internal evidence; no third-party content permission is inferred."
+      },
+      "allowedDestinations": [
+        "Internal repository candidate review"
+      ],
+      "allowedModifications": [
+        "Keep the exact source path, checksum, draft/internal classification, limitations and relevant accessible alternative linked; changed bytes require refreshed provenance and review."
+      ],
+      "expiry": "No external-use permission granted; reassess before any proposed external use and at the next source review.",
+      "reviewTrigger": [
+        "Before any external reuse or publication.",
+        "Source bytes, copy, composition, accessibility alternative, evidence scope or destination changes.",
+        "At expiry or upon source-owner/rights update."
+      ],
+      "redaction": {
+        "required": false,
+        "method": "Format-scoped internal inspection only; no general redaction or privacy guarantee.",
+        "visualPixelReview": "See exact linked review/visual receipt when applicable; independent review pending.",
+        "renderedMetadataAndNotesReview": "Only receipt-scoped checks apply; otherwise not performed.",
+        "releaseExportExists": false,
+        "scope": "Internal candidate only; no released derivative."
+      },
+      "lineage": {
+        "derivedFrom": [],
+        "derivatives": [],
+        "transformations": [
+          "Exact internal candidate copy or validation support; no publication permission."
+        ]
+      },
+      "compositionDependencies": [],
+      "checksum": {
+        "algorithm": "SHA-256",
+        "value": "51fd4ebd501012ce4d6ab4d8bf8f64ce469a8a304bdf95bbc6beb74d8ba5a885",
+        "status": "Exact current bytes for internal candidate review; no approval granted."
+      },
+      "reviewer": "Independent repository review pending.",
       "reviewDate": null,
       "reviewStatus": "pending",
       "publishability": "blocked",
